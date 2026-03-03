@@ -1,0 +1,21 @@
+{
+  "name": "tg-cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "telegram": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "node --import tsx src/cli.ts",
+    "build": "tsc",
+    "telegram": "node --import tsx src/cli.ts"
+  },
+  "dependencies": {
+    "incur": "^0.1.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
